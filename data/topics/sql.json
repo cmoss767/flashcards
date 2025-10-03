@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+    "answer": "INNER returns matching rows from both tables; LEFT returns all from left and matches (or NULLs) from right."
+  },
+  {
+    "id": 2,
+    "question": "What is normalization?",
+    "answer": "The process of organizing data to reduce redundancy and improve integrity (1NF, 2NF, 3NF, BCNF)."
+  },
+  {
+    "id": 3,
+    "question": "Explain indexes and their trade-offs.",
+    "answer": "Indexes speed reads by providing fast lookup but slow writes and consume storage."
+  },
+  {
+    "id": 4,
+    "question": "What is a transaction and ACID properties?",
+    "answer": "A unit of work with Atomicity, Consistency, Isolation, Durability guarantees."
+  },
+  {
+    "id": 5,
+    "question": "Difference between WHERE and HAVING?",
+    "answer": "WHERE filters rows before aggregation; HAVING filters groups after aggregation."
+  },
+  {
+    "id": 6,
+    "question": "What is a primary key vs foreign key?",
+    "answer": "Primary uniquely identifies a row; foreign references a primary key in another table."
+  },
+  {
+    "id": 7,
+    "question": "Explain SQL injection and prevention techniques.",
+    "answer": "Injection is malicious query manipulation; prevent with parameterized queries and least privilege."
+  },
+  {
+    "id": 8,
+    "question": "What is a CTE?",
+    "answer": "A Common Table Expression is a temporary named result set used within a single statement for readability and recursion."
+  },
+  {
+    "id": 9,
+    "question": "Difference between OLTP and OLAP?",
+    "answer": "OLTP handles transactional workloads; OLAP supports analytical queries over large datasets."
+  },
+  {
+    "id": 10,
+    "question": "What is a window function?",
+    "answer": "A function that performs calculations across sets of rows related to the current row using OVER clauses."
+  }
+]

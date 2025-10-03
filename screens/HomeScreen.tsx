@@ -4,8 +4,11 @@ import { StackNavigationProp } from '@react-navigation/stack';
 import { RootStackParamList } from '../App';
 
 const TOPICS = [
-  { id: 'csharp', name: 'C#', file: 'csharp.json' },
-  { id: 'javascript', name: 'JavaScript', file: 'javascript.json' },
+	{ id: 'csharp', name: 'C#', file: 'csharp.json' },
+	{ id: 'javascript', name: 'JavaScript', file: 'javascript.json' },
+	{ id: 'python', name: 'Python', file: 'python.json' },
+	{ id: 'react', name: 'React', file: 'react.json' },
+	{ id: 'sql', name: 'SQL', file: 'sql.json' },
 ];
 
 type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'Home'>;

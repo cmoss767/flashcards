@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What is a list comprehension in Python?",
+    "answer": "A concise way to create lists using an expression and a for clause, optionally with filters."
+  },
+  {
+    "id": 2,
+    "question": "Explain the difference between list and tuple.",
+    "answer": "Lists are mutable sequences; tuples are immutable sequences."
+  },
+  {
+    "id": 3,
+    "question": "What is a generator?",
+    "answer": "A function that yields values lazily using the yield keyword, producing an iterator."
+  },
+  {
+    "id": 4,
+    "question": "What is the GIL?",
+    "answer": "The Global Interpreter Lock allows only one thread to execute Python bytecode at a time in CPython."
+  },
+  {
+    "id": 5,
+    "question": "Difference between == and is?",
+    "answer": "== checks value equality; is checks object identity (same memory reference)."
+  },
+  {
+    "id": 6,
+    "question": "How to manage virtual environments?",
+    "answer": "Use venv or virtualenv to isolate dependencies per project."
+  },
+  {
+    "id": 7,
+    "question": "What is a decorator?",
+    "answer": "A function that takes another function and returns a modified function, often used for cross-cutting concerns."
+  },
+  {
+    "id": 8,
+    "question": "Explain list vs dict vs set use-cases.",
+    "answer": "Lists for ordered items, dicts for key-value mapping, sets for uniqueness and fast membership."
+  },
+  {
+    "id": 9,
+    "question": "What are dataclasses?",
+    "answer": "Python 3.7+ feature providing boilerplate-free classes with generated init, repr, and eq."
+  },
+  {
+    "id": 10,
+    "question": "How do context managers work?",
+    "answer": "They implement __enter__ and __exit__ to manage resources; used via the with statement."
+  }
+]

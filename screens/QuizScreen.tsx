@@ -36,8 +36,13 @@ const QuizScreen: React.FC<Props> = ({ route, navigation }) => {
           topicData = require('../data/topics/csharp.json');
         } else if (topicFile === 'javascript.json') {
           topicData = require('../data/topics/javascript.json');
-        }
-        else {
+        } else if (topicFile === 'python.json') {
+          topicData = require('../data/topics/python.json');
+        } else if (topicFile === 'react.json') {
+          topicData = require('../data/topics/react.json');
+        } else if (topicFile === 'sql.json') {
+          topicData = require('../data/topics/sql.json');
+        } else {
           throw new Error(`Unknown topic file: ${topicFile}`);
         }
         
