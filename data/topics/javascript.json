@@ -13,5 +13,40 @@
     "id": 3,
     "question": "What is 'this' keyword in JavaScript?",
     "answer": "'this' refers to the object it belongs to. Its value depends on how a function is called (invocation context)."
+  },
+  {
+    "id": 4,
+    "question": "What is the event loop in JavaScript?",
+    "answer": "The event loop coordinates the call stack and the task queues, allowing JavaScript to perform non-blocking I/O by deferring callbacks until the stack is clear."
+  },
+  {
+    "id": 5,
+    "question": "Explain prototypal inheritance.",
+    "answer": "Objects can inherit directly from other objects via the prototype chain. Property lookups traverse the chain until found or until reaching null."
+  },
+  {
+    "id": 6,
+    "question": "Difference between == and ===?",
+    "answer": "`===` checks for strict equality (no type coercion), while `==` allows type coercion before comparison."
+  },
+  {
+    "id": 7,
+    "question": "What is a Promise and its states?",
+    "answer": "A Promise represents an async result and has states: pending, fulfilled, or rejected."
+  },
+  {
+    "id": 8,
+    "question": "What does async/await do?",
+    "answer": "Syntactic sugar over Promises that allows writing asynchronous code in a synchronous style using await for Promise resolution."
+  },
+  {
+    "id": 9,
+    "question": "What is hoisting?",
+    "answer": "Variable and function declarations are moved to the top of their scope during compilation. `var` declarations are hoisted as undefined; `let/const` are hoisted but in the temporal dead zone."
+  },
+  {
+    "id": 10,
+    "question": "Explain debounce vs throttle.",
+    "answer": "Debounce delays invoking a function until a pause in events; throttle ensures a function runs at most once per interval."
   }
 ] 

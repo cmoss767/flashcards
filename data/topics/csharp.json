@@ -98,5 +98,30 @@
     "id": 20,
     "question": "What is dependency injection?",
     "answer": "A design pattern where dependencies are provided to a class, rather than being created by the class, promoting loose coupling."
+  },
+  {
+    "id": 21,
+    "question": "What is the difference between struct and class in C#?",
+    "answer": "Structs are value types stored on the stack (typically) and cannot inherit from other structs; classes are reference types, support inheritance, and are allocated on the heap."
+  },
+  {
+    "id": 22,
+    "question": "Explain IDisposable and the dispose pattern.",
+    "answer": "IDisposable exposes Dispose() to free unmanaged resources. The dispose pattern combines Dispose with a protected virtual Dispose(bool) and a finalizer when needed."
+  },
+  {
+    "id": 23,
+    "question": "Difference between IEnumerable, ICollection, and IList?",
+    "answer": "IEnumerable supports iteration; ICollection adds Count and modification; IList adds indexers and ordering."
+  },
+  {
+    "id": 24,
+    "question": "What is async stream (IAsyncEnumerable<T>)?",
+    "answer": "An asynchronous sequence that yields elements over time using await foreach, useful for streaming data."
+  },
+  {
+    "id": 25,
+    "question": "What are records in C#?",
+    "answer": "Records are reference types optimized for immutable data models with value-based equality and concise syntax."
   }
 ] 

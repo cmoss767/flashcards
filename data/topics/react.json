@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What are React hooks?",
+    "answer": "Functions like useState and useEffect that let you use state and lifecycle features in function components."
+  },
+  {
+    "id": 2,
+    "question": "Explain useEffect dependency array.",
+    "answer": "It controls when the effect re-runs; include values the effect uses. Empty array runs once."
+  },
+  {
+    "id": 3,
+    "question": "What is reconciliation?",
+    "answer": "React's process of diffing virtual DOM and applying minimal updates to the real DOM."
+  },
+  {
+    "id": 4,
+    "question": "What is props drilling and how to avoid it?",
+    "answer": "Passing props through intermediate components; avoid with context, composition, or state management libraries."
+  },
+  {
+    "id": 5,
+    "question": "Explain memo, useMemo, and useCallback.",
+    "answer": "memo prevents unnecessary re-renders; useMemo memoizes values; useCallback memoizes functions."
+  },
+  {
+    "id": 6,
+    "question": "What is key in a list and why is it important?",
+    "answer": "A stable identifier for list items to help React track changes and optimize rendering."
+  },
+  {
+    "id": 7,
+    "question": "Controlled vs uncontrolled components?",
+    "answer": "Controlled inputs derive value from state; uncontrolled rely on the DOM with refs."
+  },
+  {
+    "id": 8,
+    "question": "Difference between state and props?",
+    "answer": "Props are inputs from parents; state is local, mutable data managed within a component."
+  },
+  {
+    "id": 9,
+    "question": "What is React context?",
+    "answer": "A mechanism to share values across the component tree without props drilling."
+  },
+  {
+    "id": 10,
+    "question": "How to optimize performance in React?",
+    "answer": "Memoization, code splitting, virtualization, avoiding unnecessary re-renders, and using production builds."
+  }
+]
